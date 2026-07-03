@@ -1,0 +1,17 @@
+# Distributed computing
+pyspark>=4.0.0
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.26.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Machine learning utilities (evaluation, confusion matrix)
+scikit-learn>=1.4.0
+
+# Notebook environment
+jupyter>=1.0.0
+notebook>=7.0.0

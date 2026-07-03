@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (raw/large datasets should not be committed)
+data/*.csv
+data/*.parquet
+!data/README.md
+
+# Model artifacts (Spark model directories can be large / binary)
+models/*/
+!models/README.md
+
+# Spark
+metastore_db/
+derby.log
+spark-warehouse/
+
+# Streaming demo data
+streaming_data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Colab
+.config/
